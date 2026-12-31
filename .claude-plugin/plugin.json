@@ -1,0 +1,11 @@
+{
+  "name": "reactions",
+  "version": "0.2.0",
+  "description": "Emoji reactions under Claude's replies: thumbs up, confused and X send right away, a heart goes with the next message",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "main character energy",
+    "url": "https://buildmce.com"
+  },
+  "license": "MIT"
+}

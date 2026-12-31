@@ -1,0 +1,7 @@
+{
+  "name": "claude-code-reactions",
+  "owner": { "name": "main character energy" },
+  "plugins": [
+    { "name": "reactions", "source": "./", "description": "Emoji reactions under Claude's replies" }
+  ]
+}
